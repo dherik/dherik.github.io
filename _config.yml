@@ -101,7 +101,6 @@ defaults:
       layout: single
       author_profile: true
       read_time: true
-      comments: true
       share: true
       related: true
   # _pages
@@ -118,11 +117,6 @@ category_archive:
 tag_archive:
   type: liquid
   path: /tags/
-
-comments:
-  provider: "disqus"
-  disqus:
-    shortname: "dherik"
 
 analytics:
   provider: "google-gtag"
