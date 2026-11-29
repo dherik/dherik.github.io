@@ -1,0 +1,113 @@
+/*!
+ * giscus Matrix theme — phosphor-green terminal palette for the Matrix skin.
+ * Based on GitHub's dark theme (MIT), repainted to match _sass/minimal-mistakes/skins/_matrix.scss.
+ * Loaded through `data-theme` in the giscus embed, so CSS variables are scoped to <main>.
+ */
+main {
+  /* syntax highlighting (mirrors the site's base16 Matrix palette) */
+  --color-prettylights-syntax-comment: #4e7a56;
+  --color-prettylights-syntax-constant: #33ffd6;
+  --color-prettylights-syntax-entity: #a9dcb2;
+  --color-prettylights-syntax-storage-modifier-import: #cfe8d0;
+  --color-prettylights-syntax-entity-tag: #59ff8a;
+  --color-prettylights-syntax-keyword: #00ff41;
+  --color-prettylights-syntax-string: #8effa3;
+  --color-prettylights-syntax-variable: #ffb000;
+  --color-prettylights-syntax-brackethighlighter-unmatched: #ff5f56;
+  --color-prettylights-syntax-invalid-illegal-text: #cfe8d0;
+  --color-prettylights-syntax-invalid-illegal-bg: #5c1114;
+  --color-prettylights-syntax-carriage-return-text: #cfe8d0;
+  --color-prettylights-syntax-carriage-return-bg: #7a161a;
+  --color-prettylights-syntax-string-regexp: #00ff41;
+  --color-prettylights-syntax-markup-list: #ffb000;
+  --color-prettylights-syntax-markup-heading: #00b32e;
+  --color-prettylights-syntax-markup-italic: #cfe8d0;
+  --color-prettylights-syntax-markup-bold: #ffffff;
+  --color-prettylights-syntax-markup-deleted-text: #ffd8d3;
+  --color-prettylights-syntax-markup-deleted-bg: #5c1114;
+  --color-prettylights-syntax-markup-inserted-text: #b4f1b4;
+  --color-prettylights-syntax-markup-inserted-bg: #0f3a1c;
+  --color-prettylights-syntax-markup-changed-text: #ffddb0;
+  --color-prettylights-syntax-markup-changed-bg: #4a2a05;
+  --color-prettylights-syntax-markup-ignored-text: #cfe8d0;
+  --color-prettylights-syntax-markup-ignored-bg: #123c5a;
+  --color-prettylights-syntax-meta-diff-range: #a9dcb2;
+  --color-prettylights-syntax-brackethighlighter-angle: #4e7a56;
+  --color-prettylights-syntax-sublimelinter-gutter-mark: #35543d;
+  --color-prettylights-syntax-constant-other-reference-link: #8effa3;
+
+  /* buttons */
+  --color-btn-text: #cfe8d0;
+  --color-btn-bg: #122019;
+  --color-btn-border: #2a4733;
+  --color-btn-shadow: 0 0 #0000;
+  --color-btn-inset-shadow: 0 0 #0000;
+  --color-btn-hover-bg: #1a2f21;
+  --color-btn-hover-border: #00ff41;
+  --color-btn-active-bg: #16301b;
+  --color-btn-active-border: #00ff41;
+  --color-btn-selected-bg: #0c1310;
+  --color-btn-primary-text: #04130a;
+  --color-btn-primary-bg: #00b32e;
+  --color-btn-primary-border: rgba(0, 255, 65, 0.45);
+  --color-btn-primary-shadow: 0 0 #0000;
+  --color-btn-primary-inset-shadow: 0 0 #0000;
+  --color-btn-primary-hover-bg: #00ff41;
+  --color-btn-primary-hover-border: rgba(0, 255, 65, 0.7);
+  --color-btn-primary-selected-bg: #00b32e;
+  --color-btn-primary-selected-shadow: 0 0 #0000;
+  --color-btn-primary-disabled-text: rgba(207, 232, 208, 0.5);
+  --color-btn-primary-disabled-bg: rgba(0, 179, 46, 0.5);
+  --color-btn-primary-disabled-border: rgba(0, 255, 65, 0.2);
+
+  --color-action-list-item-default-hover-bg: rgba(0, 255, 65, 0.08);
+  --color-segmented-control-bg: rgba(0, 255, 65, 0.06);
+  --color-segmented-control-button-bg: #0c1310;
+  --color-segmented-control-button-selected-border: #2a4733;
+
+  /* text and surfaces */
+  --color-fg-default: #cfe8d0;
+  --color-fg-muted: #8fb79a;
+  --color-fg-subtle: #4e7a56;
+  --color-canvas-default: #0c1310;
+  --color-canvas-overlay: #0c1310;
+  --color-canvas-inset: #000000;
+  --color-canvas-subtle: #101a15;
+  --color-border-default: #2a4733;
+  --color-border-muted: #1b3022;
+  --color-neutral-muted: rgba(0, 255, 65, 0.12);
+
+  /* accents, status */
+  --color-accent-fg: #00ff41;
+  --color-accent-emphasis: #00b32e;
+  --color-accent-muted: rgba(0, 255, 65, 0.4);
+  --color-accent-subtle: rgba(0, 255, 65, 0.1);
+  --color-success-fg: #00ff41;
+  --color-attention-fg: #ffb000;
+  --color-attention-muted: rgba(255, 176, 0, 0.4);
+  --color-attention-subtle: rgba(255, 176, 0, 0.12);
+  --color-danger-fg: #ff5f56;
+  --color-danger-muted: rgba(255, 95, 86, 0.4);
+  --color-danger-subtle: rgba(255, 95, 86, 0.1);
+
+  --color-primer-shadow-inset: 0 0 #0000;
+  --color-scale-gray-7: #1a2f21;
+  --color-scale-blue-8: #16301b;
+
+  /* reactions */
+  --color-social-reaction-bg-hover: var(--color-scale-gray-7);
+  --color-social-reaction-bg-reacted-hover: var(--color-scale-blue-8);
+}
+
+/* the comment surface sits on the site background, not GitHub's */
+main .gsc-homepage-bg {
+  background-color: #0c1310;
+}
+
+/* terminal-flavoured focus ring */
+main input:focus,
+main textarea:focus {
+  border-color: var(--color-accent-fg);
+  outline: none;
+  box-shadow: 0 0 0 1px var(--color-accent-fg);
+}

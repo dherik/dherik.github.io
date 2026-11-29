@@ -21,6 +21,7 @@ description: >- # this means to ignore newlines until "baseurl:"
   to the world :).
 twitter_username: dherikbarison
 github_username: dherik
+repository: "dherik/dherik.github.io"
 minimal_mistakes_skin: matrix
 masthead_title: "you@dherik.com:~$"
 search: true
@@ -101,6 +102,7 @@ defaults:
       layout: single
       author_profile: true
       read_time: true
+      comments: true
       share: true
       related: true
   # _pages
@@ -117,6 +119,20 @@ category_archive:
 tag_archive:
   type: liquid
   path: /tags/
+
+# giscus — comments backed by GitHub Discussions.
+# Discussions and the giscus app are enabled on the repo; threads are filed
+# under the default "Announcements" category.
+comments:
+  provider: "giscus"
+  giscus:
+    repo_id: "MDEwOlJlcG9zaXRvcnkxOTQ1NjEyOTk="
+    category_name: "Announcements"
+    category_id: "DIC_kwDOC5jFE84DMNkq"
+    discussion_term: "pathname"
+    reactions_enabled: "1"
+    theme: "https://dherik.com/assets/css/giscus-matrix.css"
+    lang: "en"
 
 analytics:
   provider: "google-gtag"
